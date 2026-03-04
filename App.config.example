@@ -1,0 +1,18 @@
+<configuration>
+	
+  <appSettings>
+    <add key="BlobBaseUrlStart" value="YOUR_PUBLIC_BLOB_URL_START" />
+	<add key="BlobBaseUrlEnd" value="YOUR_PUBLIC_BLOB_URL_End" />
+  </appSettings>
+
+<connectionStrings>
+    <add name="SqlConnection"
+         connectionString="YOUR_SQL_CONNECTION"
+         providerName="System.Data.SqlClient" />
+
+         <add name="BlobConnection"
+         connectionString="YOUR_BLOB_CONNECTION"
+         providerName="System.Data.SqlClient" />
+  </connectionStrings>
+
+</configuration>
